@@ -1,0 +1,114 @@
+[
+  {
+    "id": "profil_dasar",
+    "category": "profil",
+    "title": "Profil Dasar Ardell",
+    "content": "Nama saya Ardell Aghna Mahendra, mahasiswa Informatika (Computer Science) di Institut Teknologi Bandung (ITB) semester 5. Saya memiliki minat besar dalam memecahkan masalah yang kompleks melalui Data Analytics, Artificial Intelligence, dan Software Engineering. Saya juga lulusan Data Analytics Bootcamp dari Purwadhika Digital Technology School dengan nilai Final Project 91.3/100. Motto saya adalah terus belajar dan memberikan dampak nyata lewat data dan teknologi.",
+    "keywords": ["nama", "profil", "biodata", "siapa", "diri", "ardell", "itb", "purwadhika"]
+  },
+  {
+    "id": "kontak",
+    "category": "profil",
+    "title": "Informasi Kontak Ardell",
+    "content": "Email: aghnaaardell@gmail.com. GitHub: https://github.com/ArdellAghna. LinkedIn: https://www.linkedin.com/in/ardell-aghna-mahendra-293744286. Instagram: @ardellaghna. Nomor telepon: +6287888439192.",
+    "keywords": ["email", "kontak", "github", "linkedin", "instagram", "hubungi", "contact"]
+  },
+  {
+    "id": "pendidikan",
+    "category": "pendidikan",
+    "title": "Riwayat Pendidikan Ardell",
+    "content": "Saya menempuh pendidikan S1 Computer Science di Institut Teknologi Bandung (ITB) sejak Agustus 2023 hingga sekarang dengan IPK 2.67/4.00. Selain itu, saya juga menyelesaikan Data Analytics Professional Program di Purwadhika Digital Technology School (Oktober 2025 – Januari 2026) dengan nilai Final Exam 85/100 dan Final Project 91.3/100. Di ITB, saya belajar algoritma, pemrograman, struktur data, jaringan komputer, dan banyak mata kuliah teknik informatika lainnya.",
+    "keywords": ["pendidikan", "kuliah", "itb", "purwadhika", "gpa", "ipk", "semester", "informatika"]
+  },
+  {
+    "id": "keahlian_data_analytics",
+    "category": "keahlian",
+    "title": "Keahlian Data Analytics",
+    "content": "Data Analytics adalah bidang utama saya. Saya menguasai end-to-end data analysis workflow: mulai dari data cleansing, transformasi data, Exploratory Data Analysis (EDA), hingga visualisasi dan storytelling. Saya berpengalaman menggunakan Python (Pandas, NumPy, Matplotlib, Seaborn) untuk analisis data dan SQL (MySQL) untuk query database. Untuk Business Intelligence, saya menggunakan Tableau untuk membangun dashboard interaktif yang memonitor KPI dan mengidentifikasi market trends. Saya juga menguasai inferential statistics seperti Hypothesis Testing (A/B Testing, t-test, ANOVA) dan correlation analysis.",
+    "keywords": ["data analytics", "pandas", "numpy", "tableau", "sql", "eda", "visualisasi", "statistik", "a/b testing", "dashboard"]
+  },
+  {
+    "id": "keahlian_python",
+    "category": "keahlian",
+    "title": "Keahlian Python & Data Science",
+    "content": "Python adalah bahasa utama saya untuk analisis data dan machine learning. Saya menguasai Pandas untuk data manipulation, NumPy untuk numerical computing, Matplotlib dan Seaborn untuk data visualization. Saya juga pernah menggunakan Python untuk membuat aplikasi desktop (Tkinter), membangun REST API (FastAPI), dan mengimplementasikan berbagai algoritma. Di Purwadhika, saya mengerjakan project analisis tren pasar maskapai penerbangan AS selama 30 tahun menggunakan Python.",
+    "keywords": ["python", "pandas", "numpy", "matplotlib", "seaborn", "tkinter", "fastapi", "programming"]
+  },
+  {
+    "id": "keahlian_software_engineering",
+    "category": "keahlian",
+    "title": "Keahlian Software Engineering",
+    "content": "Di bidang Software Engineering, saya berpengalaman dengan berbagai bahasa pemrograman: Python, Java, C++, C, dan TypeScript/JavaScript. Untuk web development, saya menggunakan Next.js dan React untuk frontend, FastAPI untuk backend API. Saya juga berpengalaman dengan SQL (MySQL), Git untuk version control, Docker, dan WordPress. Selain itu, saya familiar dengan n8n untuk workflow automation.",
+    "keywords": ["software engineering", "java", "c++", "next.js", "react", "typescript", "git", "docker", "wordpress", "pemrograman"]
+  },
+  {
+    "id": "proyek_airline_analysis",
+    "category": "proyek",
+    "title": "Analisis Tren Pasar Maskapai Penerbangan AS (1993-2024)",
+    "content": "Ini adalah project Data Analytics bootcamp saya di Purwadhika. Saya menganalisis dataset penerbangan AS selama 30 tahun menggunakan Python untuk mengidentifikasi dampak krisis keuangan dan pergeseran perilaku penumpang pasca-pandemi. Saya merancang Tableau Story untuk memvisualisasikan transisi dominasi pasar dari business hubs ke leisure destinations (Miami, Orlando). Saya juga merumuskan rekomendasi bisnis strategis seperti fitur 'Price Lock' dan promosi 'Early Bird' berdasarkan elastisitas harga musiman dan tren inflasi. Project ini dipublish di GitHub dan Tableau Public.",
+    "keywords": ["airline", "analisis", "tableau", "python", "penerbangan", "data analytics", "purwadhika", "bootcamp", "visualisasi"]
+  },
+  {
+    "id": "proyek_buat_cv",
+    "category": "proyek",
+    "title": "Buat_CV – ATS CV Search Application",
+    "content": "Buat_CV adalah aplikasi ATS (Applicant Tracking System) yang saya kembangkan sebagai tugas besar algoritma strategi di ITB. Aplikasi ini mengekstrak dan mencocokkan keyword dari resume PDF menggunakan algoritma string-matching terstruktur: Knuth-Morris-Pratt (KMP) dan Boyer-Moore untuk pencarian eksak yang cepat, Levenshtein Distance untuk fuzzy matching, dan Regular Expressions untuk ekstraksi data. Dibuat menggunakan Python (Tkinter) dan MySQL.",
+    "keywords": ["ats", "cv", "resume", "kmp", "boyer-moore", "string matching", "algoritma", "python", "mysql", "tubes"]
+  },
+  {
+    "id": "proyek_tcp_chat",
+    "category": "proyek",
+    "title": "TCP Chat Application",
+    "content": "TCP Chat Application adalah proyek jaringan komputer di ITB. Saya membuat aplikasi chat client-server yang robust menggunakan protokol TCP. Aplikasi ini mendemonstrasikan konsep jaringan inti seperti transmisi pesan real-time, broadcasting ke multiple clients, dan penanganan koneksi multi-client secara serentak menggunakan socket programming dalam bahasa C.",
+    "keywords": ["tcp", "chat", "jaringan", "networking", "socket", "client-server", "c programming", "real-time", "tubes"]
+  },
+  {
+    "id": "proyek_kizuna",
+    "category": "proyek",
+    "title": "KIZUNA – Image Compression with Quadtree",
+    "content": "KIZUNA adalah sistem kompresi gambar berbasis quadtree yang saya kembangkan sebagai tugas kecil algoritma di ITB. Sistem ini menggunakan pendekatan divide-and-conquer untuk segmentasi gambar secara efisien, merepresentasikan data visual dengan lebih kompak. Project ini memperkuat pemahaman saya tentang spatial data structures, image processing, dan algorithm design. Dibuat menggunakan C++.",
+    "keywords": ["kizuna", "kompresi", "gambar", "quadtree", "divide and conquer", "c++", "algoritma", "image compression"]
+  },
+  {
+    "id": "proyek_halalhub",
+    "category": "proyek",
+    "title": "HalalHub – Software Manajemen UMKM",
+    "content": "HalalHub adalah software berbasis GUI yang dikembangkan menggunakan Python dan Tkinter, dirancang khusus untuk usaha kecil dan menengah (UMKM) yang menjual pakaian dan aksesori Muslim. Aplikasi ini membantu UMKM dalam manajemen inventori, pencatatan penjualan, dan pengelolaan bisnis secara keseluruhan. Dikembangkan sebagai tugas besar rekayasa perangkat lunak di ITB.",
+    "keywords": ["halalhub", "umkm", "gui", "tkinter", "python", "manajemen", "inventori", "bisnis", "muslim"]
+  },
+  {
+    "id": "pengalaman_purwadhika",
+    "category": "pengalaman",
+    "title": "Pengalaman di Purwadhika Digital Technology School",
+    "content": "Saya menyelesaikan Data Analytics Professional Program di Purwadhika dari Oktober 2025 hingga Januari 2026. Program ini sangat intensif dan mengajarkan saya end-to-end data analytics workflow. Saya belajar Python untuk data analysis, SQL untuk database querying, Tableau untuk data visualization, dan statistical methods untuk business intelligence. Final project saya berupa analisis 30 tahun data penerbangan AS mendapat nilai 91.3/100. Saya juga mendapatkan sertifikat Data Analytics Skill Accelerator dari Purwadhika.",
+    "keywords": ["purwadhika", "bootcamp", "data analytics", "sertifikat", "program", "belajar"]
+  },
+  {
+    "id": "pengalaman_hmif",
+    "category": "pengalaman",
+    "title": "Pengalaman di HMIF ITB",
+    "content": "Saya aktif di Himpunan Mahasiswa Informatika (HMIF) ITB sebagai anggota Divisi Media dan Informasi sejak September 2024. Peran utama saya adalah mengelola strategi konten digital dan komunikasi komunitas untuk mahasiswa Informatika ITB. Saya memimpin publikasi visual dan dokumentasi untuk berbagai acara besar seperti PEMILU HMIF 2025, SPARTA 2024 (Orientasi Mahasiswa Baru), dan Wisuda Oktober 2024. Saya berkolaborasi dengan tim lintas fungsi untuk menghasilkan aset multimedia berkualitas tinggi untuk lebih dari 1.000 anggota.",
+    "keywords": ["hmif", "itb", "media", "informasi", "dokumentasi", "organisasi", "himpunan", "mahasiswa"]
+  },
+  {
+    "id": "prestasi",
+    "category": "prestasi",
+    "title": "Prestasi dan Pencapaian Ardell",
+    "content": "Prestasi terbesar saya adalah memenangkan penghargaan Best Team sebagai Web Designer & Creative Strategist di kompetisi Pakansuper 2023, terpilih sebagai tim terbaik dari 9 tim dan mewakili ITB di event yang lebih besar. Saya juga telah mempublish 3 research paper di ResearchGate: 'Penerapan Sistem Persamaan Linear pada Sistem Shot Meter Game NBA 2K', 'Penerapan Kombinatorika dalam Menentukan Probabilitas Pack Opening FIFA Ultimate Team', dan 'Optimalisasi Penempatan Wifi Access Point di Apartemen Menggunakan Algoritma Greedy'.",
+    "keywords": ["prestasi", "award", "best team", "pakansuper", "research", "paper", "publikasi", "pencapaian"]
+  },
+  {
+    "id": "karakter_kepribadian",
+    "category": "karakter",
+    "title": "Karakter dan Kepribadian Ardell",
+    "content": "Saya adalah orang yang sangat detail-oriented dan analytical. Saya senang memecahkan masalah kompleks dan mengubah data mentah menjadi insight yang actionable. Dalam teamwork, saya bisa berperan sebagai pemimpin maupun anggota tim sesuai kebutuhan. Saya memiliki learning agility yang tinggi — cepat beradaptasi dengan teknologi dan konsep baru. Saya juga passionate di bidang photography dan dokumentasi visual, yang tercermin dari peran saya di HMIF dan ARKAVIDIA.",
+    "keywords": ["karakter", "kepribadian", "detail", "analytical", "teamwork", "learning", "adaptasi"]
+  },
+  {
+    "id": "rekrutmen_value",
+    "category": "rekrutmen",
+    "title": "Mengapa Harus Merekrut Ardell",
+    "content": "Saya membawa kombinasi unik antara keahlian Data Analytics yang solid dan kemampuan Software Engineering yang baik. Sebagai Data Analytics professional, saya mampu melakukan end-to-end analysis mulai dari data cleansing hingga business recommendations, membangun dashboard Tableau yang actionable, dan menggunakan statistical methods untuk validasi hipotesis bisnis. Sebagai AI Engineer, saya familiar dengan konsep RAG, machine learning, dan telah mengikuti workshop RAG-based Chatbot. Sebagai Software Engineer, saya berpengalaman dengan berbagai bahasa dan frameworks. Yang membedakan saya adalah kemampuan data storytelling — mengkomunikasikan technical insights kepada stakeholders dengan cara yang mudah dipahami dan berdampak.",
+    "keywords": ["rekrutmen", "hire", "kelebihan", "value", "data analytics", "ai engineer", "software engineer", "keahlian"]
+  }
+]

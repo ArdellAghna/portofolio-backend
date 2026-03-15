@@ -1,0 +1,46 @@
+[
+  {
+    "id": "skills_data_analytics",
+    "category": "Data Analytics",
+    "skills": [
+      { "name": "Python", "level": "Advanced", "years": 2 },
+      { "name": "Pandas", "level": "Advanced", "years": 2 },
+      { "name": "NumPy", "level": "Advanced", "years": 2 },
+      { "name": "Tableau", "level": "Intermediate", "years": 1 },
+      { "name": "SQL (MySQL)", "level": "Intermediate", "years": 2 },
+      { "name": "Matplotlib", "level": "Intermediate", "years": 2 },
+      { "name": "Seaborn", "level": "Intermediate", "years": 1 },
+      { "name": "A/B Testing", "level": "Intermediate", "years": 1 },
+      { "name": "EDA", "level": "Advanced", "years": 2 }
+    ]
+  },
+  {
+    "id": "skills_software_engineering",
+    "category": "Software Engineering",
+    "skills": [
+      { "name": "Java", "level": "Intermediate", "years": 2 },
+      { "name": "C++", "level": "Intermediate", "years": 2 },
+      { "name": "C", "level": "Intermediate", "years": 1 },
+      { "name": "TypeScript", "level": "Beginner", "years": 1 },
+      { "name": "JavaScript", "level": "Intermediate", "years": 2 },
+      { "name": "Next.js", "level": "Beginner", "years": 1 },
+      { "name": "React", "level": "Beginner", "years": 1 },
+      { "name": "FastAPI", "level": "Beginner", "years": 1 },
+      { "name": "Git", "level": "Intermediate", "years": 2 },
+      { "name": "Docker", "level": "Beginner", "years": 1 },
+      { "name": "WordPress", "level": "Intermediate", "years": 2 },
+      { "name": "n8n", "level": "Beginner", "years": 1 }
+    ]
+  },
+  {
+    "id": "skills_tools",
+    "category": "Tools & Others",
+    "skills": [
+      { "name": "Excel", "level": "Intermediate", "years": 2 },
+      { "name": "Canva", "level": "Advanced", "years": 3 },
+      { "name": "Capcut", "level": "Intermediate", "years": 2 },
+      { "name": "Regex", "level": "Intermediate", "years": 1 },
+      { "name": "Tkinter", "level": "Intermediate", "years": 2 }
+    ]
+  }
+]

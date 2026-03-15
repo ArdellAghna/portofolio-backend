@@ -1,0 +1,83 @@
+[
+  {
+    "id": "airline_analysis",
+    "title": "US Airline Market Trends Analysis (1993–2024)",
+    "category": "Data Analytics",
+    "techStack": ["Python", "Pandas", "NumPy", "Tableau", "Matplotlib", "Seaborn"],
+    "github": "https://github.com/ArdellAghna/Bootcamp-Data-Analytics-Purwadhika",
+    "description": "Analyzed a 30-year aviation dataset using Python to identify the impact of financial crises and post-pandemic shifts in passenger behavior. Designed a Tableau Story visualizing the transition of market dominance from business hubs to leisure destinations. Formulated strategic business recommendations based on seasonal price elasticity and inflation trends.",
+    "highlights": ["30-year dataset analysis", "Tableau Story publication", "Business strategy recommendations"]
+  },
+  {
+    "id": "buat_cv",
+    "title": "Buat_CV – ATS CV Search Application",
+    "category": "Software Engineering",
+    "techStack": ["Python", "MySQL", "Tkinter", "KMP", "Boyer-Moore", "Levenshtein Distance"],
+    "github": "https://github.com/ArdellAghna/Tubes3_Buat_CV",
+    "description": "An ATS-style CV search desktop application that extracts and matches keywords from PDF resumes using structured string-matching algorithms. Implements KMP and Boyer-Moore for exact matching, Levenshtein Distance for fuzzy matching, and Regex for data extraction.",
+    "highlights": ["Multiple string matching algorithms", "PDF processing", "Desktop GUI with Tkinter"]
+  },
+  {
+    "id": "tcp_chat",
+    "title": "TCP Chat Application",
+    "category": "Software Engineering",
+    "techStack": ["C", "TCP/IP", "Socket Programming"],
+    "github": "https://github.com/ArdellAghna/tugas-besar-if2230-jaringan-komputer-dikom",
+    "description": "A robust client-server chat application built on the TCP protocol demonstrating core networking concepts: real-time message transmission, broadcasting, and concurrent multi-client connections.",
+    "highlights": ["TCP/IP networking", "Multi-client concurrent connections", "Real-time broadcasting"]
+  },
+  {
+    "id": "kizuna",
+    "title": "KIZUNA – Image Compression with Quadtree",
+    "category": "Software Engineering",
+    "techStack": ["C++", "Quadtree", "Divide & Conquer"],
+    "github": "https://github.com/ArdellAghna/Tucil2_13523133_13523151",
+    "description": "A quadtree-driven image compression system applying divide-and-conquer segmentation to efficiently represent visual data, reinforcing spatial data structures and performance-oriented algorithm design.",
+    "highlights": ["Quadtree data structure", "Divide-and-conquer algorithm", "Image processing"]
+  },
+  {
+    "id": "halalhub",
+    "title": "HalalHub – UMKM Business Management",
+    "category": "Software Engineering",
+    "techStack": ["Python", "Tkinter"],
+    "github": "https://github.com/ArdellAghna/IF2150-2024-K03-G07-HalalHub",
+    "description": "A GUI-based software developed using Python and Tkinter for small and medium-sized enterprises (SMEs/UMKM) to manage businesses selling Muslim clothing and accessories.",
+    "highlights": ["Desktop GUI application", "Business management features", "Inventory tracking"]
+  },
+  {
+    "id": "iq_puzzle",
+    "title": "IQ Puzzle Pro Solver",
+    "category": "Software Engineering",
+    "techStack": ["Python", "Backtracking", "Search Pruning"],
+    "github": "https://github.com/ArdellAghna",
+    "description": "An algorithmic solver for the IQ Puzzle Pro game utilizing a brute-force approach optimized with intelligent search space pruning, demonstrating combinatorial optimization skills.",
+    "highlights": ["Brute force with pruning", "Combinatorial optimization", "Search space reduction"]
+  },
+  {
+    "id": "skibiditify",
+    "title": "Skibiditify – Intelligent Finder System",
+    "category": "Software Engineering",
+    "techStack": ["Python", "Linear Algebra", "PCA", "NumPy"],
+    "github": "https://github.com/ArdellAghna/Tubes-Algeo02-23124",
+    "description": "An intelligent finder/recommender system utilizing linear algebra and geometry concepts including PCA from scratch for image searching and Query by Humming for audio search.",
+    "highlights": ["PCA from scratch", "Audio recognition", "Linear algebra applications"]
+  },
+  {
+    "id": "jepangor",
+    "title": "Jepangor – Full-Stack Web Application",
+    "category": "Software Engineering",
+    "techStack": ["Python", "FastAPI", "Next.js", "React", "TypeScript"],
+    "github": "https://github.com/ArdellAghna/Tubes2_BE_Jepangor",
+    "description": "A full-stack web application implementing clean separation of concerns with independent backend API (FastAPI) and frontend (Next.js) architectures, handling user management and robust data processing.",
+    "highlights": ["REST API backend", "Next.js frontend", "Clean architecture"]
+  },
+  {
+    "id": "purrymail",
+    "title": "PurryMail – CLI Mail Application",
+    "category": "Software Engineering",
+    "techStack": ["C", "Data Structures", "Linked Lists", "Queues"],
+    "github": "https://github.com/ArdellAghna/Tubes-Alstrukdat",
+    "description": "A CLI-based simulated mail application utilizing foundational data structures to manage, store, and traverse messages efficiently, demonstrating strict memory management and structured data manipulation.",
+    "highlights": ["Foundational data structures", "Memory management", "CLI application design"]
+  }
+]
