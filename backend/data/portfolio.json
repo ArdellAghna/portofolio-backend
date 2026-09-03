@@ -110,5 +110,33 @@
     "title": "Mengapa Harus Merekrut Ardell",
     "content": "Saya membawa kombinasi unik antara keahlian Data Analytics yang solid dan kemampuan Software Engineering yang baik. Sebagai Data Analytics professional, saya mampu melakukan end-to-end analysis mulai dari data cleansing hingga business recommendations, membangun dashboard Tableau yang actionable, dan menggunakan statistical methods untuk validasi hipotesis bisnis. Sebagai AI Engineer, saya familiar dengan konsep RAG, machine learning, dan telah mengikuti workshop RAG-based Chatbot. Sebagai Software Engineer, saya berpengalaman dengan berbagai bahasa dan frameworks. Yang membedakan saya adalah kemampuan data storytelling — mengkomunikasikan technical insights kepada stakeholders dengan cara yang mudah dipahami dan berdampak.",
     "keywords": ["rekrutmen", "hire", "kelebihan", "value", "data analytics", "ai engineer", "software engineer", "keahlian"]
+  },
+  {
+    "id": "pengalaman_bi",
+    "category": "pengalaman",
+    "title": "Pengalaman Internship di Bank Indonesia",
+    "content": "Saya bekerja sebagai Data Scientist Intern di Central Bank of Indonesia dari Juni 2026 hingga Agustus 2026. Saya melakukan riset dan benchmarking model forecasting untuk supply-demand valuta asing. Selain itu, saya juga membangun alat Summarizer berbasis AI untuk Annual Assessment books menggunakan Azure AI services, dan melakukan User Acceptance Testing (UAT) untuk aplikasi Internal Data Portal Bank Indonesia.",
+    "keywords": ["bank indonesia", "bi", "data scientist", "intern", "azure ai", "forecasting", "uat"]
+  },
+  {
+    "id": "pengalaman_oskm",
+    "category": "pengalaman",
+    "title": "Pengalaman di OSKM ITB",
+    "content": "Saya berperan sebagai Frontend Developer di OSKM ITB dari Mei 2026 hingga Agustus 2026. Saya mendesain dan mengembangkan antarmuka web responsif dan komponen onboarding interaktif untuk platform e-commerce resmi OSKM menggunakan Next.js, TypeScript, React, dan Bun. Saya berkolaborasi dengan tim UI/UX dan backend untuk menghasilkan web platform yang scalable.",
+    "keywords": ["oskm", "frontend developer", "itb", "next.js", "react", "typescript", "ui/ux"]
+  },
+  {
+    "id": "proyek_akreditasi_stei",
+    "category": "proyek",
+    "title": "Sistem Terintegrasi Repository dan Dashboard Data Akreditasi STEI ITB",
+    "content": "Ini adalah proyek PPL 2026 saya bersama tim. Kami membangun platform web terintegrasi untuk STEI ITB guna mengelola proses akreditasi program studi. Sistem ini dibangun dengan arsitektur client-server modular menggunakan Next.js (frontend) dan Express.js beserta Prisma ORM (backend). Fitur utamanya meliputi sinkronisasi data terpusat, parsing data kuantitatif Excel secara otomatis, rich text editing untuk laporan kualitatif, serta sistem notifikasi early warning berbasis nilai ambang batas akreditasi.",
+    "keywords": ["akreditasi", "stei", "itb", "ppl", "next.js", "express", "prisma", "software engineering"]
+  },
+  {
+    "id": "proyek_antrean_umkm",
+    "category": "proyek",
+    "title": "UI/UX Aplikasi Antrean Digital untuk UMKM Kecil (SDG 8)",
+    "content": "Saya merancang prototipe High Fidelity untuk aplikasi antrean digital yang ditargetkan untuk UMKM. Aplikasi ini memungkinkan pelanggan mengambil nomor antrean secara digital, memantau status secara real-time, dan membantu pemilik UMKM mengelola antrean serta statistik harian. Saya melakukan usability testing menggunakan metrik SEQ, SUS, dan NPS, yang menghasilkan skor sangat baik (SUS 91.4, NPS 100).",
+    "keywords": ["ui/ux", "figma", "antrean digital", "umkm", "prototype", "usability testing", "sus", "nps", "sdg 8"]
   }
 ]

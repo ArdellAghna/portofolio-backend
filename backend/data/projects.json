@@ -1,5 +1,23 @@
 [
   {
+    "id": "sistem_akreditasi_stei",
+    "title": "Sistem Terintegrasi Repository & Dashboard Akreditasi STEI ITB",
+    "category": "Software Engineering",
+    "techStack": ["Next.js", "React", "TypeScript", "TailwindCSS", "Express.js", "PostgreSQL", "Prisma"],
+    "github": "",
+    "description": "Developed an integrated web-based platform for STEI ITB to manage the study program accreditation process. Built with a modular client-server architecture. The system features centralized data synchronization, automated quantitative data parsing (Excel), rich text editing for qualitative reports (Word), and an early warning notification system based on accreditation passing grades.",
+    "highlights": ["Full-stack Web Development", "Automated Excel/Word Parsing", "Role-Based Access Control (RBAC)"]
+  },
+  {
+    "id": "antrean_digital_umkm",
+    "title": "Aplikasi Antrean Digital untuk UMKM Kecil (SDG 8)",
+    "category": "UI/UX Design",
+    "techStack": ["Figma", "UI/UX Design", "Prototyping", "Usability Testing"],
+    "github": "",
+    "description": "Designed a High Fidelity Prototype for a digital queue application aimed at small and medium enterprises (UMKM). The app allows customers to take queue numbers digitally, monitor queue status in real-time, and provides UMKM owners with queue management and daily statistics. Conducted usability testing using SEQ, SUS, and NPS metrics with excellent results.",
+    "highlights": ["High Fidelity Prototype", "Usability Testing (SUS 91.4, NPS 100)", "Queue Management System"]
+  },
+  {
     "id": "airline_analysis",
     "title": "US Airline Market Trends Analysis (1993–2024)",
     "category": "Data Analytics",
